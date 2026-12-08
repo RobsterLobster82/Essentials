@@ -1977,7 +1977,7 @@ GameObject:
   - component: {fileID: 556532837}
   - component: {fileID: 556532840}
   m_Layer: 10
-  m_Name: lizardEnemy
+  m_Name: bunnyEnemy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
